@@ -22,27 +22,30 @@ A hands-on virtual networking and cybersecurity lab built using Oracle VirtualBo
 - Kali Linux – Security testing environment
 - Metasploitable 2 – Intentionally vulnerable lab target
 
-## Practical Activities
 
-### 1. Virtual Network Configuration
-- Configured Kali Linux and Metasploitable 2.
-- Established an isolated Internal Network.
-- Assigned static IPv4 addresses.
+## Project Documentation
 
-### 2. Network Discovery and Scanning
-- Practised host discovery.
-- Explored Nmap scanning techniques.
-- Examined TCP port states.
+Explore the practical work and lab configuration:
 
-### 3. Packet Capture and Analysis
-- Captured network traffic using Wireshark.
-- Examined TCP three-way handshake (SYN, SYN-ACK, ACK).
-- Observed TCP connection termination and reset packets.
-- Inspected FTP communication using Follow TCP Stream.
+| Documentation | Description |
+|---|---|
+| [Lab Setup](docs/lab-setup.md) | Virtual machines and network configuration |
+| [Nmap Scanning](docs/nmap-scanning.md) | Network discovery and TCP scanning |
+| [Wireshark Analysis](docs/wireshark-analysis.md) | Packet capture and TCP analysis |
+| [UDP Scanning](docs/udp-scanning.md) | UDP scanning and protocol behaviour |
 
-### 4. UDP Scanning
-- Practised UDP scanning using Nmap.
-- Explored UDP traffic and packet behaviour.
+## Project Structure
+
+```text
+virtual-networking-cybersecurity-lab/
+│
+├── README.md
+└── docs/
+    ├── lab-setup.md
+    ├── nmap-scanning.md
+    ├── wireshark-analysis.md
+    └── udp-scanning.md
+```
 
 ## Learning Outcomes
 - Understanding of TCP/IP communication.
